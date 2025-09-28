@@ -1,0 +1,108 @@
+{
+  "herbsforever.com": {
+    "site": "herbsforever.com",
+    "status": "error",
+    "profiles": [],
+    "error": "Cannot switch to a different thread\n\tCurrent:  <greenlet.greenlet object at 0x000001DD03D04E00 (otid=0x000001DD03D11470) current active started main>\n\tExpected: <greenlet.greenlet object at 0x000001DD03C655C0 (otid=0x000001DD03AE90E0) suspended active started main>"
+  },
+  "siberiangreen.ca": {
+    "site": "siberiangreen.ca",
+    "status": "error",
+    "profiles": [],
+    "error": "Cannot switch to a different thread\n\tCurrent:  <greenlet.greenlet object at 0x000001DD03D044C0 (otid=0x000001DD03D10C00) current active started main>\n\tExpected: <greenlet.greenlet object at 0x000001DD03C655C0 (otid=0x000001DD03AE90E0) suspended active started main>"
+  },
+  "hautcacao.ca": {
+    "site": "hautcacao.ca",
+    "status": "error",
+    "profiles": [],
+    "error": "Cannot switch to a different thread\n\tCurrent:  <greenlet.greenlet object at 0x000001DD03D04E00 (otid=0x000001DD03D11470) current active started main>\n\tExpected: <greenlet.greenlet object at 0x000001DD03C655C0 (otid=0x000001DD03AE90E0) suspended active started main>"
+  },
+  "supliful.com": {
+    "site": "supliful.com",
+    "status": "error",
+    "profiles": [],
+    "error": "Cannot switch to a different thread\n\tCurrent:  <greenlet.greenlet object at 0x000001DD03D04740 (otid=0x000001DD03D10ED0) current active started main>\n\tExpected: <greenlet.greenlet object at 0x000001DD03C655C0 (otid=0x000001DD03AE90E0) suspended active started main>"
+  },
+  "greenjeeva.ca": {
+    "site": "greenjeeva.ca",
+    "status": "error",
+    "profiles": [],
+    "error": "Cannot switch to a different thread\n\tCurrent:  <greenlet.greenlet object at 0x000001DD03D04A40 (otid=0x000001DD03D111A0) current active started main>\n\tExpected: <greenlet.greenlet object at 0x000001DD03C655C0 (otid=0x000001DD03AE90E0) suspended active started main>"
+  },
+  "mrvitamins.com.au": {
+    "site": "mrvitamins.com.au",
+    "status": "error",
+    "profiles": [],
+    "error": "Cannot switch to a different thread\n\tCurrent:  <greenlet.greenlet object at 0x000001DD03D044C0 (otid=0x000001DD03D10C00) current active started main>\n\tExpected: <greenlet.greenlet object at 0x000001DD03C655C0 (otid=0x000001DD03AE90E0) suspended active started main>"
+  },
+  "greentrading.com.au": {
+    "site": "greentrading.com.au",
+    "status": "error",
+    "profiles": [],
+    "error": "Cannot switch to a different thread\n\tCurrent:  <greenlet.greenlet object at 0x000001DD03D04A40 (otid=0x000001DD03D111A0) current active started main>\n\tExpected: <greenlet.greenlet object at 0x000001DD03C655C0 (otid=0x000001DD03AE90E0) suspended active started main>"
+  },
+  "ellvishealth.ca": {
+    "status": "unknown",
+    "profiles": [],
+    "error": null
+  },
+  "smithspharmacy.ca": {
+    "site": "smithspharmacy.ca",
+    "status": "error",
+    "profiles": [],
+    "error": "Cannot switch to a different thread\n\tCurrent:  <greenlet.greenlet object at 0x000001DD03D04740 (otid=0x000001DD03D10ED0) current active started main>\n\tExpected: <greenlet.greenlet object at 0x000001DD03C655C0 (otid=0x000001DD03AE90E0) suspended active started main>"
+  },
+  "supplementwarehouse.com.au": {
+    "site": "supplementwarehouse.com.au",
+    "status": "error",
+    "profiles": [],
+    "error": "Cannot switch to a different thread\n\tCurrent:  <greenlet.greenlet object at 0x000001DD03D044C0 (otid=0x000001DD03D10C00) current active started main>\n\tExpected: <greenlet.greenlet object at 0x000001DD03C655C0 (otid=0x000001DD03AE90E0) suspended active started main>"
+  },
+  "buyorganicsonline.com.au": {
+    "site": "buyorganicsonline.com.au",
+    "status": "error",
+    "profiles": [],
+    "error": "Cannot switch to a different thread\n\tCurrent:  <greenlet.greenlet object at 0x000001DD03D04A40 (otid=0x000001DD03D111A0) current active started main>\n\tExpected: <greenlet.greenlet object at 0x000001DD03C655C0 (otid=0x000001DD03AE90E0) suspended active started main>"
+  },
+  "naturitas.com.au": {
+    "site": "naturitas.com.au",
+    "status": "error",
+    "profiles": [],
+    "error": "Cannot switch to a different thread\n\tCurrent:  <greenlet.greenlet object at 0x000001DD03D04740 (otid=0x000001DD03D10ED0) current active started main>\n\tExpected: <greenlet.greenlet object at 0x000001DD03C655C0 (otid=0x000001DD03AE90E0) suspended active started main>"
+  },
+  "thevitaminoutlet.com.au": {
+    "site": "thevitaminoutlet.com.au",
+    "status": "error",
+    "profiles": [],
+    "error": "Cannot switch to a different thread\n\tCurrent:  <greenlet.greenlet object at 0x000001DD03D04E00 (otid=0x000001DD03D11470) current active started main>\n\tExpected: <greenlet.greenlet object at 0x000001DD03C655C0 (otid=0x000001DD03AE90E0) suspended active started main>"
+  },
+  "healthpalace.ca": {
+    "site": "healthpalace.ca",
+    "status": "error",
+    "profiles": [],
+    "error": "Cannot switch to a different thread\n\tCurrent:  <greenlet.greenlet object at 0x000001DD03D04A40 (otid=0x000001DD03D111A0) current active started main>\n\tExpected: <greenlet.greenlet object at 0x000001DD03C655C0 (otid=0x000001DD03AE90E0) suspended active started main>"
+  },
+  "superdiscountsupplements.com.au": {
+    "status": "unknown",
+    "profiles": [],
+    "error": null
+  },
+  "purewellness.com.au": {
+    "site": "purewellness.com.au",
+    "status": "error",
+    "profiles": [],
+    "error": "Cannot switch to a different thread\n\tCurrent:  <greenlet.greenlet object at 0x000001DD03D044C0 (otid=0x000001DD03D10C00) current active started main>\n\tExpected: <greenlet.greenlet object at 0x000001DD03C655C0 (otid=0x000001DD03AE90E0) suspended active started main>"
+  },
+  "themiraclemoss.ca": {
+    "site": "themiraclemoss.ca",
+    "status": "error",
+    "profiles": [],
+    "error": "Cannot switch to a different thread\n\tCurrent:  <greenlet.greenlet object at 0x000001DD03D04740 (otid=0x000001DD03D10ED0) current active started main>\n\tExpected: <greenlet.greenlet object at 0x000001DD03C655C0 (otid=0x000001DD03AE90E0) suspended active started main>"
+  },
+  "wellvishealth.ca": {
+    "site": "wellvishealth.ca",
+    "status": "error",
+    "profiles": [],
+    "error": "Cannot switch to a different thread\n\tCurrent:  <greenlet.greenlet object at 0x000001DD03D04E00 (otid=0x000001DD03D11470) current active started main>\n\tExpected: <greenlet.greenlet object at 0x000001DD03C655C0 (otid=0x000001DD03AE90E0) suspended active started main>"
+  }
+}
